@@ -1,0 +1,400 @@
+
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>לומדת חפיפה | צוות ספארי</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Heebo:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<header class="topbar">
+  <a class="safari-logo" href="https://madorhat.github.io/ourWebsite/"
+     target="_blank" title="לאתר צוות ספארי">S</a>
+  <span>צוות ספארי | לומדת חפיפה</span>
+</header>
+
+<main>
+
+  <!-- מסך פתיחה -->
+  <section class="screen active" id="home">
+    <div class="hero">
+      <div class="cord-decoration">
+
+</div>
+
+      <span class="eyebrow">נעים להכיר, מפתחת חדשה!</span>
+      <h1>ברוכה הבאה<br><span>לחיל השלישות!</span></h1>
+
+      <p class="hero-subtitle">
+        אנחנו יודעות שההתחלה יכולה להיות קצת מבלבלת.
+        אז הכנו לך מפת דרכים קטנה שתעשה סדר.
+      </p>
+
+      <div class="welcome-sticker">💗</div>
+
+      <button class="primary" data-go="journey">
+        יאללה, מתחילות! ←
+      </button>
+    </div>
+  </section>
+
+
+  <!-- המעבר מבסמ"ח לשלישות -->
+  <section class="screen" id="journey">
+    <div class="section-head">
+      <span class="eyebrow">פרק 01 · המעבר הגדול</span>
+      <h2>מבסמ"ח <span>לשלישות</span></h2>
+      <p>אותה מפתחת. שרוך חדש. כתובת חדשה.</p>
+    </div>
+
+    <div class="journey">
+      <div class="place">
+        <img src="assets/shlishut.png" alt="בסמ״ח">
+        <h3>בסמ"ח</h3>
+        <span>מכאן הגענו</span>
+      </div>
+
+      <div class="transfer">
+        <div class="transfer-note">פקודת הצבה התקבלה!</div>
+        <img src="assets/pink-cord.png" alt="שרוך ורוד">
+        <div class="walking">👩🏻‍💻</div>
+        <div class="road">••••••••••••</div>
+        <div class="arrow">←</div>
+      </div>
+
+      <div class="place">
+        <img src="assets/basmach.png" alt="שלישות רמת גן">
+        <h3>שלישות רמת גן</h3>
+        <span>כאן אנחנו עכשיו</span>
+      </div>
+    </div>
+
+    <div class="speech">
+      💬 רגע, אז מי הלקוחות שלנו?
+      <b>בה"ד 11!</b>
+      אנחנו בשלישות, והם מגיעים אלינו עם צרכים הדרכתיים.
+    </div>
+
+    <button class="primary" data-go="client">הבנתי, מה עושים עכשיו? ←</button>
+  </section>
+
+
+  <!-- עבודה מול לקוח -->
+  <section class="screen" id="client">
+    <div class="section-head">
+      <span class="eyebrow">פרק 02 · מתחילות לעבוד</span>
+      <h2>הגיע לקוח <span>מבה"ד 11!</span></h2>
+      <p>קודם כול, נושמות. אחר כך מתאמות פגישה.</p>
+    </div>
+
+    <div class="client-flow">
+      <div class="flow-card">
+        <div class="big-icon">📞</div>
+        <h3>1. יוצרים קשר</h3>
+        <p>מתאמות פגישה עם הלקוח ומבינות מה הצורך.</p>
+      </div>
+
+      <div class="flow-arrow">←</div>
+
+      <div class="flow-card">
+        <div class="big-icon">💬</div>
+        <h3>2. מדברות</h3>
+        <p>שואלות, מקשיבות ומדייקות את הדרישות.</p>
+      </div>
+
+      <div class="flow-arrow">←</div>
+
+      <div class="flow-card">
+        <div class="big-icon">📝</div>
+        <h3>3. מסמך הצעה</h3>
+        <p>ממלאות יחד עם הלקוח את הסעיפים הרלוונטיים.</p>
+      </div>
+    </div>
+
+    <div class="whatsapp">
+      
+<div class="phone">
+  <div class="phone-header">
+    <span>●</span> WhatsApp · בה"ד 11
+  </div>
+
+  <div class="chat-messages" id="chatMessages">
+    <div class="typing" id="typing">
+      <span></span><span></span><span></span>
+    </div>
+  </div>
+
+  <div class="chat-status" id="chatStatus">
+    מתחברות לשיחה...
+  </div>
+
+  <button class="sound-button" id="soundButton">
+    🔇 הפעלת צלילים
+  </button>
+</div>
+
+    </div>
+
+    <button class="primary" data-go="proposal">בואי למסמך ההצעה ←</button>
+  </section>
+
+
+  <!-- מסמך הצעה -->
+  <section class="screen" id="proposal">
+    <div class="section-head">
+      <span class="eyebrow">פרק 03 · מסמך ההצעה</span>
+      <h2>לא לשכוח <span>לשאול!</span></h2>
+      <p>פותחות את המסמך ובוחרות מה רלוונטי לפרויקט.</p>
+    </div>
+
+    <div class="proposal-box">
+      <div class="proposal-header">
+        <div class="document-icon">📄</div>
+        <div>
+          <h3>מסמך הצעה</h3>
+          <span>עובדות יחד עם הלקוח</span>
+        </div>
+      </div>
+
+      <div class="proposal-options">
+        <button class="proposal-option" data-question="need">🎯 מה הצורך?</button>
+        <button class="proposal-option" data-question="audience">👥 מי קהל היעד?</button>
+        <button class="proposal-option" data-question="goal">🏁 מה המטרה?</button>
+        <button class="proposal-option" data-question="materials">📎 אילו חומרים קיימים?</button>
+        <button class="proposal-option" data-question="format">🎨 איזה תוצר מתאים?</button>
+        <button class="proposal-option" data-question="time">⏰ מה לוח הזמנים?</button>
+      </div>
+
+      <div class="question-answer" id="questionAnswer">
+        לחצי על נושא כדי לראות דוגמאות לשאלות שאפשר לשאול.
+      </div>
+
+      <a class="document-link" href="assets/template-proposal.docx" download>
+        ⬇ פתיחת מסמך ההצעה המלא
+      </a>
+    </div>
+
+    <div class="tip">
+      💡 <b>טיפ קטן:</b> לא חייבות לשאול הכול! ממלאות תוך כדי השיחה את מה שרלוונטי.
+    </div>
+
+    <button class="primary" data-go="format">הלקוח יצא מרוצה? ממשיכות! ←</button>
+  </section>
+
+
+  <!-- בחירת פורמט -->
+  <section class="screen" id="format">
+    <div class="section-head">
+      <span class="eyebrow">פרק 04 · בחירת התוצר</span>
+      <h2>איזו לומדה <span>נכין?</span></h2>
+      <p>לא כל צורך חייב להפוך לאותו סוג תוצר.</p>
+    </div>
+
+    <div class="format-grid">
+      <button class="format-card" data-format="video">
+        <span>🎬</span>
+        <b>סרטון</b>
+        <small>כשצריך להמחיש תהליך</small>
+      </button>
+
+      <button class="format-card" data-format="website">
+        <span>💻</span>
+        <b>לומדה אינטרנטית</b>
+        <small>למידה בשלבים ואינטראקציות</small>
+      </button>
+
+      <button class="format-card" data-format="podcast">
+        <span>🎧</span>
+        <b>פודקאסט</b>
+        <small>למידה דרך האזנה</small>
+      </button>
+
+      <button class="format-card" data-format="game">
+        <span>🎮</span>
+        <b>משחק/סימולציה</b>
+        <small>תרגול בדרך חווייתית</small>
+      </button>
+    </div>
+
+    <div class="selection-result" id="formatResult">
+    </div>
+
+    <button class="primary" data-go="figma"> לתיק מסכים</button>
+  </section>
+
+
+  <!-- פיגמה -->
+  <section class="screen" id="figma">
+    <div class="section-head">
+      <span class="eyebrow">פרק 05 · אפיון ועיצוב</span>
+      <h2>לפני הקוד — <span>פיגמה!</span></h2>
+      <p>מתכננות איך הלומדה תיראה לפני שמתחילות לבנות.</p>
+    </div>
+
+    <div class="figma-counter">
+  <div class="figma-icon">F</div>
+  <div class="counter-label">FIGMA · בניית תיק מסכים</div>
+  <div class="counter-number">
+  </div>
+  <div class="counter-progress">
+    <div></div>
+  </div>
+  <p>מסכים מתוכננים. עכשיו נשאר רק לבנות אותם 😉</p>
+</div>
+
+    <div class="tip">
+      ✨ בונות צ'ק מסכים: מה מופיע בכל מסך? מה לחיץ? לאן כל כפתור מוביל?
+    </div>
+
+    <button class="primary" data-go="review">מוכנות להציג ללקוח ←</button>
+  </section>
+
+
+  <!-- הצגת התוצר -->
+  <section class="screen" id="review">
+    <div class="section-head">
+      <span class="eyebrow">פרק 06 · חוזרות ללקוח</span>
+      <h2>מציגות את <span>התוצר!</span></h2>
+      <p>זה הזמן לקבל פידבק לפני הפיתוח המלא.</p>
+    </div>
+
+    <div class="review-visual">
+      <div class="review-person">👩🏻‍💻</div>
+      <div class="review-message">אז... מה דעתכם?</div>
+      <div class="review-reaction">😍 💬 👍</div>
+    </div>
+
+    <div class="tip">
+      מקבלות הערות, מבצעות תיקונים ומוודאות שאנחנו והלקוח באותו ראש.
+    </div>
+
+    <button class="primary" data-go="build">קיבלנו אישור! לקוד ←</button>
+  </section>
+
+
+  <!-- פיתוח -->
+  <section class="screen" id="build">
+    <div class="section-head">
+      <span class="eyebrow">פרק 07 · יוצאות לפיתוח</span>
+      <h2>הופכות עיצוב <span>לקוד!</span></h2>
+      <p>בוחרות את הכלים שמתאימים לתוצר.</p>
+    </div>
+
+    <div class="code-grid">
+      <div class="code-card">
+        <div class="code-icon">🌐</div>
+        <h3>HTML</h3>
+        <p>מבנה ותוכן</p>
+      </div>
+      <div class="code-card">
+        <div class="code-icon">🎨</div>
+        <h3>CSS</h3>
+        <p>עיצוב ונראות</p>
+      </div>
+      <div class="code-card">
+        <div class="code-icon">⚡</div>
+        <h3>JavaScript</h3>
+        <p>פעולות ואינטראקציות</p>
+      </div>
+    </div>
+
+    <div class="tip">
+      💡 אפשר להשתמש גם ב-React כשזה מתאים לפרויקט, אבל לא חייבים!
+    </div>
+
+    <div class="ai-box">
+      <h3>🤖 ויש גם אותי!</h3>
+      <p>אפשר להיעזר ב-ChatGPT לכתיבת קוד, איתור תקלות, רעיונות ועיצוב.</p>
+      <h4>איך כותבות פרומפט טוב?</h4>
+      <div class="prompt-example">
+        "בני לי מסך פתיחה ללומדה בעברית, RTL, בצבעי כחול וורוד. השתמשי ב-HTML, CSS ו-JavaScript. אני רוצה כפתור שמוביל למסך הבא..."
+      </div>
+      <button class="secondary" id="copyPrompt">📋 העתקת הפרומפט</button>
+      <span id="copyStatus"></span>
+    </div>
+
+    <button class="primary" data-go="example">רוצות לראות דוגמה אמיתית? ←</button>
+  </section>
+
+
+  <!-- דוגמת ביקור בית -->
+  <section class="screen" id="example">
+    <div class="section-head">
+      <span class="eyebrow">פרק 08 · תוצר מהצוות</span>
+      <h2>לומדת <span>ביקור בית</span></h2>
+      <p>ככה זה נראה כשכל השלבים מתחברים לתוצר אחד.</p>
+    </div>
+
+    <div class="example-window">
+      <div class="example-home">🏡</div>
+      <h3>לומדת ביקור בית</h3>
+      <div class="example-features">
+        <span>📚 שלבי למידה</span>
+        <span>🧩 אינטראקציות</span>
+        <span>❓ שאלון</span>
+        <span>🎮 משחק</span>
+      </div>
+      <a href="https://pd02mt.github.io/HouseVisit-fixed/"
+         target="_blank" class="example-link">
+        לפתיחת הלומדה ↗
+      </a>
+    </div>
+
+    <button class="primary" data-go="offline">מה עושים לפני המסירה? ←</button>
+  </section>
+
+
+  <!-- עבודה ללא אינטרנט והלבנה -->
+  <section class="screen" id="offline">
+    <div class="section-head">
+      <span class="eyebrow">פרק 09 · רגע לפני המסירה</span>
+      <h2>אופליין? <span>סודי? מוכנות!</span></h2>
+      <p>לפעמים הלומדה צריכה לעבור לסביבה מסווגת.</p>
+    </div>
+
+    <div class="security-visual">
+      <div class="security-icon">🔐</div>
+      <h3>מערכת שדה התעופה</h3>
+      <p>כשצריך להעביר את הלומדה לסודי, בודקות אם נדרש תהליך הלבנה ומבצעות אותו לפי הנהלים והגורמים המוסמכים.</p>
+    </div>
+
+    <div class="offline-card">
+      <h3>בדיקת מוכנות למסירה</h3>
+      <label><input type="checkbox"> כל התמונות והקבצים נמצאים בתיקייה</label>
+      <label><input type="checkbox"> אין תלות בקישורים חיצוניים</label>
+      <label><input type="checkbox"> הלומדה נפתחת ללא אינטרנט</label>
+      <label><input type="checkbox"> כל הכפתורים והמסכים נבדקו</label>
+      <label><input type="checkbox"> בוצעו התאמות לדרישות האבטחה</label>
+    </div>
+
+    <button class="primary" data-go="finish">סיימנו! 🎉 ←</button>
+  </section>
+
+
+  <!-- סיום -->
+  <section class="screen" id="finish">
+    <div class="finish">
+      <div class="finish-icon">🎀</div>
+      <span class="eyebrow">צוות ספארי</span>
+      <h1>את מוכנה <span>לצאת לדרך!</span></h1>
+      <p>מהבסמ"ח לשלישות, מלקוח לתוצר — ועכשיו תורך ליצור.</p>
+      <div class="finish-message">אנחנו כאן לכל שאלה, רעיון או באג קטן 😉</div>
+      
+      <button class="primary" id="restart">מתחילות מחדש ↻</button>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <span>צוות ספארי 💗</span>
+  <span id="progress">1 / 10</span>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
