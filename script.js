@@ -126,27 +126,7 @@ const formatNames = {
   game: "🎮 משחק"
 };
 
-const formatCards =
-  document.querySelectorAll(".format-card");
 
-formatCards.forEach(card => {
-
-  card.addEventListener("click", () => {
-
-    formatCards.forEach(item =>
-      item.classList.remove("selected")
-    );
-
-    card.classList.add("selected");
-
-    const format = card.dataset.format;
-
-    document.getElementById("formatResult").textContent =
-      `בחירה מעולה! ${formatNames[format]} נבחרו לפרויקט 💗`;
-
-  });
-
-});
 
 // העתקת פרומפט לדוגמה
 const copyButton = document.getElementById("copyPrompt");
